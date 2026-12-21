@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Track Keeper
+## Notes: Keeps your tracking (herbs, minerals, hunter tracking...) up, even after death, and can cycle it on the move.
+## Notes-frFR: Garde ta recherche (herbes, minerais, pistages du chasseur...) active, même après la mort, et peut l'alterner en déplacement.
+## Author: Spocky
+## Version: 0.7.0
+## IconTexture: Interface\AddOns\TrackKeeper\Icon
+## Category-enUS: Professions
+## Category-frFR: Métiers
+## SavedVariablesPerCharacter: TrackKeeperCharDB
+
+TrackKeeper.lua

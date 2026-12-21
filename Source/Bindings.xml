@@ -1,0 +1,4 @@
+<Bindings>
+    <Binding name="CLICK TrackKeeperButton:LeftButton" category="Track Keeper">
+    </Binding>
+</Bindings>
